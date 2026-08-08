@@ -858,3 +858,186 @@ footer {
 .footer-bottom-links a:hover {
   color: #fff;
 }
+
+
+
+/* =======================================================
+   RESPONSIVE (mobile/tablet) — desktop rules kor ku qoran
+   lama taabanin, waxaan halkan ku dartay override-yo
+   ku shaqeeya oo kaliya screen-yada yar.
+   ======================================================= */
+@media (max-width: 900px) {
+
+  html { scroll-padding-top: 90px; }
+
+  body {
+    min-height: auto;
+    padding-top: 90px;
+  }
+
+  /* ---- Header ---- */
+  nav {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 100%;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px;
+    padding: 14px 5%;
+    background: rgba(242, 240, 240, 0.95);
+    backdrop-filter: blur(8px);
+  }
+  nav a { font-size: 14px; }
+
+  body > .solvance,
+  body > .btn {
+    position: static;
+    top: auto;
+    left: auto;
+    right: auto;
+    margin: 8px auto;
+    text-align: center;
+  }
+  .solvance p { position: static; margin-top: 4px; }
+
+  /* ---- Home ---- */
+  #Home { position: relative; }
+
+  .user, .phone, .world, .money, .content, .social {
+    position: static;
+    left: auto;
+    top: auto;
+    right: auto;
+    width: 100%;
+    max-width: 320px;
+    margin: 12px auto;
+    height: auto;
+  }
+  .user, .world { display: flex; align-items: center; gap: 10px; }
+  .user h3, .user p, .world h3, .world p {
+    position: static;
+    margin-left: 0;
+  }
+  .phone img, .money img { width: 100%; max-width: 220px; display: block; margin: 0 auto; }
+
+  .content { padding: 30px 20px 10px; text-align: center; max-width: 100%; }
+  .content .btn { position: static; margin: 20px auto 0; }
+
+  .social { flex-wrap: wrap; justify-content: center; gap: 20px; font-size: 16px; padding: 20px 10px; }
+
+  /* ---- About / mission ---- */
+  .mission {
+    position: static;
+    transform: none;
+    width: 100%;
+    padding: 40px 20px 0;
+  }
+  .mission .btn { margin: 20px auto 0; }
+
+  /* ---- Growth banner ---- */
+  .growth-banner { position: static; margin-top: 40px; padding: 0 5%; }
+  .about {
+    position: static;
+    width: 100%;
+    left: auto;
+    display: flex;
+    flex-direction: column;
+  }
+  .left { border-radius: 30px 30px 0 0; text-align: center; align-items: center; padding: 40px 25px; }
+  .left p { max-width: 100%; }
+  .cover { position: relative; height: 260px; }
+  .cover img {
+    position: static;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 0 0 30px 30px;
+  }
+
+  /* ---- Services ---- */
+  #Services { position: static; margin-top: 40px; }
+  .service { position: static; transform: none; padding: 0 20px; }
+
+  .serviceContent {
+    position: static;
+    width: 100%;
+    max-width: 380px;
+    height: auto;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 14px;
+  }
+  .progress-circle { position: static; margin: 10px 0; }
+  .servImg img, .secImg img {
+    position: static;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    margin: 6px;
+  }
+
+  .control { position: static; transform: none; width: 100%; padding: 20px 20px 0; }
+
+  .img1 { position: static; text-align: center; padding: 30px 20px; }
+  .img1 img { position: static; width: 100%; max-width: 380px; }
+
+  .img2 {
+    position: static;
+    width: 100%;
+    left: auto;
+    height: auto;
+    padding: 30px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+  }
+  .img2 img { position: static; width: 100%; max-width: 300px; margin-bottom: 20px; }
+  .user1, .money1 { position: static; margin: 10px auto; }
+  .user1 h3, .user1 p { position: static; margin-left: 0; }
+  .change { position: static; text-align: center; max-width: 100%; margin-top: 20px; }
+  .all { flex-direction: column; align-items: center; }
+  .bidix, .midig { position: static; text-align: center; }
+
+  /* ---- FAQ ---- */
+  #FAQ { position: static; margin-top: 40px; }
+  .faq { position: static; text-align: center; padding: 0 20px; }
+  .faq p { margin: 0 auto; }
+  .btn3 button { position: static; display: block; margin: 20px auto; }
+
+  .retire, .investimenty, .wealth {
+    position: static;
+    width: 90%;
+    max-width: 380px;
+    height: auto;
+    margin: 16px auto;
+  }
+
+  .join {
+    position: static;
+    width: 90%;
+    height: auto;
+    margin: 30px auto;
+    padding: 30px 20px;
+  }
+  .join h1, .join p { width: 100%; }
+  .join input { width: 100%; max-width: 260px; }
+  .join button { margin-top: 10px; }
+
+  /* ---- Footer ---- */
+  footer { position: static; margin-top: 40px; padding: 50px 6% 20px; }
+  .footer-top { grid-template-columns: 1fr; gap: 30px; text-align: center; }
+  .social-icons { justify-content: center; }
+  .footer-cols { grid-template-columns: repeat(2, 1fr); text-align: left; }
+  .footer-bottom { justify-content: center; text-align: center; }
+}
+
+@media (max-width: 480px) {
+  .content h1 { font-size: 34px; }
+  .service h1 { font-size: 32px; }
+  .left h2 { font-size: 28px; }
+  .footer-cols { grid-template-columns: 1fr; }
+}
